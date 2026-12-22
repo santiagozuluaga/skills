@@ -2,8 +2,6 @@
 
 Engineering skills that make AI agents prove their work instead of claiming it: verify on the real system, measure before optimizing, turn corrections into checks, migrate without a big bang.
 
-*[Español abajo](#español).*
-
 ## Skills
 
 | Skill | Use it for |
@@ -18,6 +16,7 @@ Engineering skills that make AI agents prove their work instead of claiming it: 
 | `prune-instructions` ✋ | Cut the cost of CLAUDE.md, AGENTS.md, rules and skills |
 | `visual-qa` | Capture a UI at several sizes and hunt visual bugs |
 | `review-large-pr` | Review a big PR by angles: scope, map, risk, tests, questions |
+| `write-commit-message` | Write commit messages as ticket + summary with WHAT and WHY lists |
 | `automate-loop` ✋ | Decide whether a repeated task should be automated, and design the smallest safe version |
 
 Each skill is a plain `SKILL.md`. Claude loads it when your request matches its description, or you can call it directly, e.g. `/rigor:verify-with-evidence`. Skills marked ✋ are long audits, so they only run when you type them.
@@ -42,14 +41,3 @@ claude plugin eval . --runs 3
 ### Other agents
 
 Copy the folders under [`skills/`](skills/) into your agent's skills directory (for example `~/.claude/skills/` or `.agents/skills/`).
-
-## Español
-
-Las mismas skills en español viven en [`es/skills/`](es/skills/): `verificar-con-evidencia`, `blindar-repo`, `correccion-a-regla`, `migrar-por-etapas`, `optimizar-con-medicion`, `podar-instrucciones`, `qa-visual`, `revisar-pr-grande`, `automatizar-ciclo`, `planear-antes-de-codificar` y `depurar-desde-reproduccion`.
-
-```
-/plugin marketplace add santiagozuluaga/skills
-/plugin install rigor-es@rigor
-```
-
-Instala solo un idioma: si instalas los dos, las skills compiten por las mismas peticiones.
