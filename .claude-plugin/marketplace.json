@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rigor",
+  "description": "Engineering skills that make agents prove their work: verify, measure, harden, migrate safely.",
+  "owner": {
+    "name": "Santiago Zuluaga",
+    "url": "https://github.com/santiagozuluaga"
+  },
+  "plugins": [
+    {
+      "name": "rigor",
+      "description": "Skills in English: plan before coding, debug from reproduction, verify with evidence, harden repo, correction to rule, migrate in stages, optimize with measurement, prune instructions, visual QA, review large PR, automate loop.",
+      "source": "./",
+      "category": "productivity"
+    },
+    {
+      "name": "rigor-es",
+      "description": "Las mismas skills en español.",
+      "source": "./es",
+      "category": "productivity"
+    }
+  ]
+}

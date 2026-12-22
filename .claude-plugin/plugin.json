@@ -1,0 +1,12 @@
+{
+  "name": "rigor",
+  "version": "1.1.0",
+  "description": "Engineering skills that make agents prove their work: verify, measure, harden, migrate safely.",
+  "author": {
+    "name": "Santiago Zuluaga",
+    "url": "https://github.com/santiagozuluaga"
+  },
+  "repository": "https://github.com/santiagozuluaga/skills",
+  "license": "MIT",
+  "keywords": ["skills", "verification", "code-review", "migration", "performance", "qa"]
+}

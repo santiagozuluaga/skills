@@ -1,0 +1,12 @@
+{
+  "name": "rigor-es",
+  "version": "1.1.0",
+  "description": "Skills de ingeniería que obligan al agente a demostrar su trabajo: verificar, medir, blindar, migrar con seguridad.",
+  "author": {
+    "name": "Santiago Zuluaga",
+    "url": "https://github.com/santiagozuluaga"
+  },
+  "repository": "https://github.com/santiagozuluaga/skills",
+  "license": "MIT",
+  "keywords": ["skills", "verificación", "revisión", "migración", "rendimiento", "qa"]
+}
